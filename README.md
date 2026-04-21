@@ -113,7 +113,7 @@ I specialize in:
 
 ## 🧩 Currently Working On
 
-- Applied AI & Data Engineering (DEPI Program)  
+- Applied AI & Data Engineering (Digilians Program)  
 - Enhancing Machine Learning skills  
 - Improving Power BI dashboards  
 - Preparing for Microsoft PL-300 Certification  
@@ -131,8 +131,8 @@ Ain Shams University
 
 ## 📜 Certifications
 
-- Digital Egypt Pioneers Initiative (DEPI) – Applied AI & Data Analyst  
-- Google Project Management Certificate  
+- Digital Egypt Pioneers Initiative (DEPI) –  Data Analyst  
+- Google Data Analysis Certificate  
 - AWS Cloud Practitioner (In Progress)  
 - Total Quality Management (CPHQ Preparatory)  
 
