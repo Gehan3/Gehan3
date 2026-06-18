@@ -1,7 +1,7 @@
 <h1 align="center">Gehan Abdelhameed</h1>
 
 <p align="center">
-  Data Analyst | Applied AI Engineer | Healthcare Data Specialist
+  Data Analyst | Applied AI Engineer | AI Healthcare Analyst | Data Scientist
 </p>
 
 <p align="center">
